@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Infix to Postfix Expression Converter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Infix to Postfix Expression Converter</h1>
+    <p class="subtitle">Understand, visualize, and convert expressions easily.</p>
+</header>
+
+<section class="info">
+    <h2>What is an Infix Expression?</h2>
+    <p>An infix expression places the operator between operands. Example: <code>A + B</code></p>
+
+    <h2>What is a Postfix Expression?</h2>
+    <p>A postfix expression places the operator after operands. Example: <code>A B +</code></p>
+
+    <h2>Why convert?</h2>
+    <p>Postfix expressions are easier for computers to evaluate using a stack.</p>
+
+    <h3>Examples</h3>
+    <ul>
+        <li><code>A + B</code> → <code>AB+</code></li>
+        <li><code>(A + B) * C</code> → <code>AB+C*</code></li>
+        <li><code>A + B * C</code> → <code>ABC*+</code></li>
+    </ul>
+</section>
+
+<section class="converter">
+    <h2>Converter</h2>
+    <input type="text" id="infixInput" placeholder="Enter infix expression (e.g. (A+B)*C)">
+    <div class="buttons">
+        <button id="convertBtn">Convert</button>
+        <button id="resetBtn" class="secondary">Reset</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+
+    <button id="stepsBtn" class="hidden secondary">See Steps</button>
+
+    <div id="stepsContainer" class="steps hidden"></div>
+</section>
+
+<footer>
+    <p>Made using HTML, CSS and JavaScript :)</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
